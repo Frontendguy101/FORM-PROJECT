@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+body {
+  background-color: #FFFFFF;
+  font-family: "Rethink Sans", sans-serif;
+
+  height: 100vh;
+
+
+}
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 1px 20px;
+  justify-content: space-between;
+
+}
+h1{
+  font-size: 50px;
+}
+h2 {
+  font-size: x-large;
+  margin: 0px auto;
+}
+.container {
+  background-color: #0F172A;
+  color: white;
+  width: 800PX;
+  height: 450px;
+  border-radius: 10px;
+  margin: 30px auto;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 40px;
+}
+
+label{
+  margin-top: 15px;
+  font-size: large;
+}
+input{
+  padding:  8px 0px;
+  border-radius: 7px;
+  border: none;
+  border:2px solid grey ;
+  padding-left: 10px;
+}
+button{
+  margin-top: 20px;
+  padding: 15px 0px;
+  width: 300px;
+  border-radius: 10px;
+  margin: 20px auto;
+  border: none;
+  font-size: larger;
+  cursor: pointer;
+  background-color: rgb(84, 84, 146);
+  color: white;
+}
+.mode button{
+  padding: 13px;
+  width: fit-content;
+}
+.light-mode{
+ background-color: #0F172A;
+}
+.dark-mode{
+  background-color: rgb(235, 234, 230);
+  color: black;
+}
+.dark{
+  background-color: black;
+  color: #FFFFFF;
+
+}
